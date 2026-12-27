@@ -1,0 +1,55 @@
+{
+  "source": "KPDN/DOSM PriceCatcher, CC BY 4.0",
+  "downloaded_utc": "2026-12-26T15:22:48.395359+00:00",
+  "as_of_cap": "2026-12-25",
+  "files": [
+    {
+      "file": "lookup_item.parquet",
+      "url": "https://storage.data.gov.my/pricecatcher/lookup_item.parquet",
+      "bytes": 16476,
+      "sha256": "c98423b330bcf57eabc7f497b587c1b9155e89db9bb56924ab7d01c87a82ee65"
+    },
+    {
+      "file": "lookup_premise.parquet",
+      "url": "https://storage.data.gov.my/pricecatcher/lookup_premise.parquet",
+      "bytes": 142508,
+      "sha256": "f9ccde914b3c82a90f87322cf26a4b9e7024d6b2f92a1676cfb0b2b8cfb25f56"
+    },
+    {
+      "file": "pricecatcher_2026-07.parquet",
+      "url": "https://storage.data.gov.my/pricecatcher/pricecatcher_2026-07.parquet",
+      "bytes": 2286215,
+      "sha256": "750f2a668937606f0d8c9fb07b58f29f6f04ed10c7bb8bd46e17a5ab255bf882"
+    },
+    {
+      "file": "pricecatcher_2026-08.parquet",
+      "url": "https://storage.data.gov.my/pricecatcher/pricecatcher_2026-08.parquet",
+      "bytes": 2517483,
+      "sha256": "d3f6bcf3b6ffc1b32c86ded4275516b9fa5961d4113235a5b6770922c602204f"
+    },
+    {
+      "file": "pricecatcher_2026-09.parquet",
+      "url": "https://storage.data.gov.my/pricecatcher/pricecatcher_2026-09.parquet",
+      "bytes": 2200588,
+      "sha256": "30cad2b7cd5199f654df5b588155f16aacd6f29fb890027f2f8c8e4686eb7ba6"
+    },
+    {
+      "file": "pricecatcher_2026-10.parquet",
+      "url": "https://storage.data.gov.my/pricecatcher/pricecatcher_2026-10.parquet",
+      "bytes": 1811777,
+      "sha256": "3e9927f4e558ff8ed35ee68c73e1c07041e3b4b853ce0354412e692c6ad904f3"
+    },
+    {
+      "file": "pricecatcher_2026-11.parquet",
+      "url": "https://storage.data.gov.my/pricecatcher/pricecatcher_2026-11.parquet",
+      "bytes": 2505446,
+      "sha256": "3d6612c9515582c62f2b9a508a8bc1e9ceaf22d27fab6ad4aea4bf096108bbb7"
+    },
+    {
+      "file": "pricecatcher_2026-12.parquet",
+      "url": "https://storage.data.gov.my/pricecatcher/pricecatcher_2026-12.parquet",
+      "bytes": 1817353,
+      "sha256": "263ca6b3d3e3f24be2be0f1232ed9d9a38c15f6eead5dff751e540666ae06642"
+    }
+  ]
+}
